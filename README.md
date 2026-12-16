@@ -28,7 +28,7 @@ This repository contains the source code of the three modules. The trained weigh
 | Semantic-Adaptive Querying (SAQ) | `models/saq.py` | `checkpoints/*/SAQ/*.pth` | ≈ 385 MB per file — distributed separately |
 | GCT bottleneck autoencoder | `models/gct_autoencoder.py` | `checkpoints/*/GCT/*.pth` | distributed separately |
 | Anomaly-manifold prototypes (GCT) | `models/gct_tuning.py` | `manifold/anomaly_manifold.h5` | distributed separately |
-| Fusion / scoring heads | `models/scoring.py` | — | no trainable parameters |
+| Loss Functions | `models/loss.py` | — | no trainable parameters |
 
 **Where the weights are hosted**
 
